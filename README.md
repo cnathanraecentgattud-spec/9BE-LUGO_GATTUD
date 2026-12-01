@@ -1,1 +1,3 @@
-# 9BE-LUGO_GATTUD
+# [epic title]
+
+[epic details]
