@@ -2,4 +2,8 @@
 
 This project helps people, future programmers, navigate their way around GitHub, the home of this project. 
 The creators, Carisse and Nathan, thought of this project to somehow help GitHub users become familiar with all the features GitHub has to offer! It solves the problem of taking too much time into finding which feature you need and generally equips us with GitHub knowledge. We hope you enjoy!
-- Carisse and Nathan, 9-Beryllium
+by: Carisse and Nathan, 9-Beryllium
+
+- Helpful Learning Resources
+This section includes external articles that can help enhance the information we have here!
+https://github.com/features 
