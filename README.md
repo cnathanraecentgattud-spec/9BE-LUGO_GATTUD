@@ -5,6 +5,6 @@ The creators, Carisse and Nathan, thought of this project to somehow help GitHub
 - by : Carisse and Nathan, 9-Beryllium
 
 - Helpful Learning Resources :
-/nThis section showcases external and additional resources that will enhance knowledge
+This section showcases external and additional resources that will enhance knowledge
 1. https://github.com/features
 2. https://help.github.com/
