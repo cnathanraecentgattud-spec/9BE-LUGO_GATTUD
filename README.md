@@ -18,4 +18,4 @@ This section showcases external and additional resources that will enhance knowl
 2. https://help.github.com/
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-by : Carisse and Nathan, 9-Beryllium
+by : Carisse and Nathan, 9-Beryllium, PSHS - CARC
