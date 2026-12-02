@@ -18,4 +18,4 @@ This section showcases external and additional resources that will enhance knowl
 2. https://help.github.com/
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-From the aspiring helpers of 9-Beryllium, Carisse Lugo and Nathan Gattud
+From the aspiring helpers of 9-Beryllium, Carisse Lugo and Nathan Gattud, PSHS CARC
